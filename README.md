@@ -1,4 +1,4 @@
-# SkyWatch
+# SkyWatch.
 
 **Airborne Object Detection, Tracking, and Video Alert Pipeline**
 
